@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Document</title>
+</head>
+
+<body>
+    <div>
+    <h1>Hello World!</h1>
+    <h2>This is second heading</h2>
+    <h3>This is third heading</h3>
+    <h4>This is fourth heading</h4>
+    <h5>This is fifth heading</h5>
+    <h6>This is sixth heading</h6>
+    <p>this is a paragraph, you can write longer text in this tag</p>
+    <p second paragraph />
+    <!--navigates to google-->
+    <a href="https://www.google.com">This is google hyperlink</a>
+    <br />
+    <!--doesnot navigate if we want only hyperlink we use # in href-->
+    <a href="#">does not navigate</a>
+    <!--image-->
+    <img src="https://th.bing.com/th/id/OIP.cdIxUn0A6NBM8tWN1zuHEAHaF0?w=226&h=180&c=7&r=0&o=5&dpr=1.6&pid=1.7"
+        alt="google image">
+    <br />
+    <!--local image-->
+    <img src="images/shuaib pic.jpg" width =300 height=300 alt="local image">
+    
+    <!--lists | 3types | ordered list | unordered list | discription list-->
+    <ul>
+        <li>first item</li>
+        <li>second item</li>
+        <li>third item</li>
+    </ul>
+
+    <ol>
+        <li>first ordered item</li>
+        <li>second ordered item</li>
+       <li>third ordered item</li>
+    </ol>
+    
+    <dl>
+        <dt>Google</dt>
+        <dd>An MNC Company, One of the  MAANG company</dd>
+        <dt>TCS</dt>
+        <dd>A service based company</dd>
+    </dl>
+
+    <!--table-->
+    <table>
+        <tr>
+            <th>Header 1</th>
+            <th>Header 2</th>
+            <th>Header 3</th>
+        </tr>
+        <tr>
+            <td>Row 1, Cell 1</td>
+            <td>Row 1, Cell 2</td>
+            <td>Row 1, Cell 3</td>
+        </tr>
+        <tr>
+            <td>Row 2, Cell 1</td>
+            <td>Row 2, Cell 2</td>
+            <td>Row 2, Cell 3</td>
+        </tr>
+        </table>
+        <div class="country">
+            <h2>India</h2>
+            <p>Capital: New Delhi</p>
+        </div>
+        <div class="country">
+            <h2>USA</h2>
+            <p>Capital: Washington, D.C.</p>
+        </div>
+        <div class="country">
+            <h2>France</h2>
+            <p>Capital: Paris</p>
+        </div>
+        <div>
+            <h2 id="id-selector">This is to represent id selector</h2>
+        </div>
+        <!--forms-->
+        <div>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter your name">
+                <br/>
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="Enter your Email">
+                <br/>
+                <label for="password">Password:</label>
+                <input type="password" id="password" placeholder="Enter your password">
+                <br/>
+                <label for="'submit">Submit:</label>
+                <input type="submit" value="submit">
+                <br/>
+                <label for="textarea">TextArea:</label>
+                <textarea id="textarea" placeholder="Enter your message:"></textarea>
+                <br/>
+                <label for="dropdown">Dropdown:</label>
+                <select id="dropdown">
+                    <option value="option">Option 1</option>
+                    <option value="option">Option 2</option>
+                    <option value="option">Option 3</option>
+                </select>
+                <br/>
+                <label>Radio Buttons:</label>
+                <input type="radio" name="radio" value="radio 1">Radio 1
+                <input type="radio" name="radio" value="radio 2">Radio 2
+                <input type="radio" name="radio" value="radio 3">Radio 3
+                <br/>
+                <label>Checkboxes:</label>
+                <input type="checkbox" name="checkbox" value="checkbox1"> Checkbox 1
+                <input type="checkbox" name="checkbox" value="checkbox2"> Checkbox 2
+                <input type="checkbox" name="checkbox" value="checkbox3"> Checkbox 3
+                <br/>
+                <label for="file">File Uplaod:</label>
+                <input type="file" id="file">
+                <br/>
+            </form>
+        </div>
+
+
+    </div>
+</body>
+</html>
